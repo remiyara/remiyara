@@ -9,7 +9,9 @@
 
 ### i'm scarlett ૮꒰ ˶• ༝ •˶꒱ა ♡ ~ 
 
-i'm a computer science and business administration student at northeastern who likes building things that are both functional and cute. previously @ fidelity, i worked on the frontend of bond beacon, an institutional bond trading platform. outside of class, you can find me building side projects abt music and coffee, competing in valorant, or listening to way too much spotify.
+i'm a computer science and business administration student at northeastern who likes building things that are both functional and cute. i'm most interested in frontend and product design, especially design systems, accessible ui, and the niche touches that make an app fun to use
+
+outside of class, you can find me building side projects about the things i love (music, coffee, and my friends), competing in valorant, and tracking all my recent restaurant finds on beli.
 
 ### projects ⋆｡°✩
 
