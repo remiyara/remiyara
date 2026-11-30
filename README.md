@@ -9,7 +9,9 @@
 
 ### i'm scarlett ૮꒰ ˶• ༝ •˶꒱ა ♡ ~ 
 
-i'm a computer science and business administration student at northeastern who likes building things that are both functional and cute. i'm most interested in frontend and product design, especially design systems, accessible ui, and the niche touches that make an app fun to use
+i'm a computer science and business administration student at northeastern who likes building things that are both functional and cute.
+
+i'm most interested in frontend and product design, especially design systems, accessible ui, and the niche touches that make an app fun to use
 
 outside of class, you can find me building side projects about the things i love (music, coffee, and my friends), competing in valorant, and tracking all my recent restaurant finds on beli.
 
@@ -20,9 +22,9 @@ outside of class, you can find me building side projects about the things i love
 
 *click the banners to access project links :3*
 
-- **harmonize** connects your spotify with a friend's and scores how compatible your music taste is
+- **harmonize** connects your spotify with a friend's to score how compatible your music taste is
 - **stardrinks** helps you find local coffee spots and save your favorites
-- **wishes** is a wishlist shopping mobile app that is currently in progress...
+- **wishes** lets you build a personalized wishlist to share with friends (in progress ✧)
 
 ### tech stack ⋆｡°✩⋆
 
